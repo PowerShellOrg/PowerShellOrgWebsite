@@ -2,7 +2,7 @@
   "activities": [
     {
       "message": "New reply in \"Best 100\" Smart TV...\"",
-      "time": "6 hours ago",
+      "time": "10 hours ago",
       "type": "reply",
       "color": "bg-purple-500"
     },
@@ -21,9 +21,9 @@
   ],
   "stats": {
     "total_topics": 19392,
-    "total_posts": 118519,
+    "total_posts": 118520,
     "active_users": 9512,
     "topics_this_week": 2
   },
-  "last_updated": "2026-11-29T12:14:15.920Z"
+  "last_updated": "2026-11-29T16:10:50.185Z"
 }
