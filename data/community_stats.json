@@ -1,13 +1,13 @@
 {
   "activities": [
     {
-      "message": "New reply in \"What scripting habit made the biggest di...\"",
-      "time": "Just now",
+      "message": "New reply in \"Best 100\" Smart TV...\"",
+      "time": "2 hours ago",
       "type": "reply",
       "color": "bg-purple-500"
     },
     {
-      "message": "1 new topics this week",
+      "message": "2 new topics this week",
       "time": "This week",
       "type": "stats",
       "color": "bg-green-500"
@@ -20,10 +20,10 @@
     }
   ],
   "stats": {
-    "total_topics": 19391,
-    "total_posts": 118517,
+    "total_topics": 19392,
+    "total_posts": 118519,
     "active_users": 9512,
-    "topics_this_week": 1
+    "topics_this_week": 2
   },
-  "last_updated": "2026-11-29T04:12:55.067Z"
+  "last_updated": "2026-11-29T08:13:46.719Z"
 }
