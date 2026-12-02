@@ -2,7 +2,7 @@
   "activities": [
     {
       "message": "New reply in \"What scripting habit made the biggest di...\"",
-      "time": "7 hours ago",
+      "time": "10 hours ago",
       "type": "reply",
       "color": "bg-purple-500"
     },
@@ -25,5 +25,5 @@
     "active_users": 9514,
     "topics_this_week": 3
   },
-  "last_updated": "2026-12-02T00:36:05.036Z"
+  "last_updated": "2026-12-02T04:16:49.240Z"
 }
