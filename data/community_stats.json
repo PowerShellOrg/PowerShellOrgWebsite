@@ -7,12 +7,6 @@
       "color": "bg-purple-500"
     },
     {
-      "message": "1 new topics this week",
-      "time": "This week",
-      "type": "stats",
-      "color": "bg-green-500"
-    },
-    {
       "message": "Active PowerShell discussions ongoing",
       "time": "Ongoing",
       "type": "community",
@@ -22,8 +16,8 @@
   "stats": {
     "total_topics": 19391,
     "total_posts": 118529,
-    "active_users": 9518,
-    "topics_this_week": 1
+    "active_users": 9520,
+    "topics_this_week": 0
   },
-  "last_updated": "2026-12-04T08:13:53.878Z"
+  "last_updated": "2026-12-04T12:16:00.191Z"
 }
