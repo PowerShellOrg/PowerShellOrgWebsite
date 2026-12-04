@@ -7,7 +7,7 @@
       "color": "bg-purple-500"
     },
     {
-      "message": "3 new topics this week",
+      "message": "2 new topics this week",
       "time": "This week",
       "type": "stats",
       "color": "bg-green-500"
@@ -20,10 +20,10 @@
     }
   ],
   "stats": {
-    "total_topics": 19393,
-    "total_posts": 118529,
-    "active_users": 9516,
-    "topics_this_week": 3
+    "total_topics": 19392,
+    "total_posts": 118530,
+    "active_users": 9518,
+    "topics_this_week": 2
   },
-  "last_updated": "2026-12-03T20:13:33.817Z"
+  "last_updated": "2026-12-04T00:42:13.030Z"
 }
