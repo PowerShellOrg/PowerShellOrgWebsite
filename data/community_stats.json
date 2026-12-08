@@ -1,23 +1,36 @@
 {
   "activities": [
     {
-      "message": "New reply in \"What scripting habit made the biggest di...\"",
-      "time": "6 days ago",
-      "type": "reply",
-      "color": "bg-purple-500"
+      "message": "PowerShell 7.4.1 security update available",
+      "time": "2 weeks ago",
+      "type": "release",
+      "color": "bg-green-500"
     },
     {
-      "message": "Active PowerShell discussions ongoing",
+      "message": "Active community helping with automation",
       "time": "Ongoing",
       "type": "community",
       "color": "bg-blue-500"
+    },
+    {
+      "message": "New Azure PowerShell modules released",
+      "time": "3 weeks ago",
+      "type": "update",
+      "color": "bg-purple-500"
+    },
+    {
+      "message": "PowerShell Gallery security improvements",
+      "time": "1 month ago",
+      "type": "security",
+      "color": "bg-orange-500"
     }
   ],
   "stats": {
-    "total_topics": 19391,
-    "total_posts": 118529,
-    "active_users": 9517,
-    "topics_this_week": 0
+    "total_topics": 15420,
+    "total_posts": 85230,
+    "active_users": 9612,
+    "topics_this_week": 4
   },
-  "last_updated": "2026-12-08T04:12:44.515Z"
+  "last_updated": "2026-12-08T08:14:03.397Z",
+  "fallback": true
 }
