@@ -1,6 +1,6 @@
 ---
 title: "Mark Santos"
-website: "https://www.markstudios.com"
+website: "https://markksantos.com/"
 github: "https://github.com/markksantos"
 ---
 
